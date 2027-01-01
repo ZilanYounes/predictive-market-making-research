@@ -1,0 +1,44 @@
+{
+  "checks": {
+    "fee_identity": 2520,
+    "per_executed": 2100,
+    "no_execution": 420,
+    "paired_identity": 1260,
+    "cohort_count": 4,
+    "daily_weighting": 1200,
+    "raw_opportunities": 3,
+    "raw_original": 3,
+    "raw_labels": 3,
+    "raw_replay": 135
+  },
+  "max_abs_error": {
+    "fee_identity": 4.440892098500626e-16,
+    "per_executed": 0.0,
+    "no_execution": 0.0,
+    "paired_identity": 1.1102230246251565e-16,
+    "cohort_count": 0.0,
+    "daily_weighting": 2.220446049250313e-16,
+    "raw_opportunities": 0.0,
+    "raw_original": 0.0,
+    "raw_labels": 0.0,
+    "raw_replay": 1.4988010832439613e-15
+  },
+  "raw_cells": [
+    {
+      "asset": "BTC",
+      "date": "2026-07-01",
+      "decisions": 8633
+    },
+    {
+      "asset": "AVAX",
+      "date": "2026-07-01",
+      "decisions": 8036
+    },
+    {
+      "asset": "XRP",
+      "date": "2026-12-01",
+      "decisions": 8361
+    }
+  ],
+  "scope": "Raw CSV Decimal replay using archived fitted crossover (not an independent refit); aggregate accounting and date weighting."
+}

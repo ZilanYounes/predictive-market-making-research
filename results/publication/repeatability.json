@@ -1,0 +1,11 @@
+{
+  "scope": "Public v0.4.1 release hashes. Five files exactly match the two-run v0.4 reference receipt; summary.json is a deterministic removal of fitted state from that repeated reference output. No new full source replay is claimed for this release.",
+  "sha256": {
+    "contrasts.csv": "f092bcadb8c97849fecbeef93d4c9139b46cc482002cd1ea55b9b427a1501a68",
+    "summary.json": "c57e86f06375c6ec5f60e0d97603efd03d09bb20bd917a89d53f045642271970",
+    "policies.csv": "029485046c3a34da4648f86a166f325fdbd80223fcd28cae19f75afee7ceaf48",
+    "forecasts.csv": "bcd268e6d680aee4ab203c766d8738b99c6cd6977e7d8d91480d12213063ff89",
+    "coverage.csv": "c2bfd227eea19c2a0d8466453b52a7ea45f35ef27e6db02d4a71e54db23e42f4",
+    "observed-identity.json": "ef64bbbd50e952a759809cc9ab53b2fa0c52978651f39aa3224772d7de707a9c"
+  }
+}

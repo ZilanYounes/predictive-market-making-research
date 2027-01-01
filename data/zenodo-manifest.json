@@ -1,0 +1,106 @@
+{
+  "doi": "10.5281/zenodo.18184441",
+  "version": "1.0",
+  "provider": "Zenodo",
+  "license": "CC-BY-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "coverage": {
+    "orders_and_book_diffs": "2025-12 UTC",
+    "trades": "2025-10 through 2026-01 UTC"
+  },
+  "public_record": "https://zenodo.org/records/18184441",
+  "verified_date_utc": "2026-12-31",
+  "local_verification": "Not acquired. Direct terminal access returned HTTP 403.",
+  "files": [
+    {
+      "name": "README.md",
+      "provider_display_size": "5.4 kB",
+      "provider_md5": "79c1f3018c90cfdce86bc68fccd1a6d8",
+      "url": "https://zenodo.org/records/18184441/files/README.md?download=1",
+      "acquired_utc": null,
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "name": "SCHEMA.md",
+      "provider_display_size": "16.1 kB",
+      "provider_md5": "44f6eaf275db120e32678c263809610d",
+      "url": "https://zenodo.org/records/18184441/files/SCHEMA.md?download=1",
+      "acquired_utc": null,
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "name": "read_data.py",
+      "provider_display_size": "24.4 kB",
+      "provider_md5": "03ccb90a9042880ef7360a54f49c9a6b",
+      "url": "https://zenodo.org/records/18184441/files/read_data.py?download=1",
+      "acquired_utc": null,
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "name": "mapdir.tar.xz",
+      "provider_display_size": "10.2 MB",
+      "provider_md5": "83f0ecdcc34a5d55e93048ac844bed3f",
+      "url": "https://zenodo.org/records/18184441/files/mapdir.tar.xz?download=1",
+      "acquired_utc": null,
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "name": "sol_orders_202512.tar.xz",
+      "provider_display_size": "6.3 GB",
+      "provider_md5": "5abed7980b4d8c57651dbb9237c02d88",
+      "url": "https://zenodo.org/records/18184441/files/sol_orders_202512.tar.xz?download=1",
+      "acquired_utc": null,
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "name": "sol_rejected_202512.tar.xz",
+      "provider_display_size": "8.5 GB",
+      "provider_md5": "7bbe3626b137d356ea4c5c3009cb3e56",
+      "url": "https://zenodo.org/records/18184441/files/sol_rejected_202512.tar.xz?download=1",
+      "acquired_utc": null,
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "name": "book_diffs_202512.tar",
+      "provider_display_size": "49.6 GB",
+      "provider_md5": "350656ae19550b14d2e1ebe025b25dc7",
+      "url": "https://zenodo.org/records/18184441/files/book_diffs_202512.tar?download=1",
+      "acquired_utc": null,
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "name": "trades_2025_12.tar",
+      "provider_display_size": "6.7 GB",
+      "provider_md5": "7949be6a52ec7fb3b591ee633bae3329",
+      "url": "https://zenodo.org/records/18184441/files/trades_2025_12.tar?download=1",
+      "acquired_utc": null,
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "name": "btc_orders_202512.tar.xz",
+      "provider_display_size": "19.3 GB",
+      "provider_md5": "5b2b2007dbd59196ba010e2b3923f5e0",
+      "url": "https://zenodo.org/records/18184441/files/btc_orders_202512.tar.xz?download=1",
+      "acquired_utc": null,
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "name": "eth_orders_202512.tar.xz",
+      "provider_display_size": "12.1 GB",
+      "provider_md5": "3cbb57a28ef63339bb1c60252cbd3024",
+      "url": "https://zenodo.org/records/18184441/files/eth_orders_202512.tar.xz?download=1",
+      "acquired_utc": null,
+      "bytes": null,
+      "sha256": null
+    }
+  ]
+}

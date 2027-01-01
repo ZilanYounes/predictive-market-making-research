@@ -1,0 +1,50 @@
+test_crossed_delta_invalidates_book (test_extension.ExtensionTests.test_crossed_delta_invalidates_book) ... ok
+test_exact_blocks_zero_and_antisymmetry (test_extension.ExtensionTests.test_exact_blocks_zero_and_antisymmetry) ... ok
+test_exact_circular_bootstrap_constant (test_extension.ExtensionTests.test_exact_circular_bootstrap_constant) ... ok
+test_fixed_notional_replay_and_accounting (test_extension.ExtensionTests.test_fixed_notional_replay_and_accounting) ... ok
+test_second_moment_bounds (test_extension.ExtensionTests.test_second_moment_bounds) ... ok
+test_side_features (test_extension.ExtensionTests.test_side_features) ... ok
+test_wrong_removal_invalidates_book (test_extension.ExtensionTests.test_wrong_removal_invalidates_book) ... ok
+test_hidden_print_cannot_fill_order (test_extension.ObservedOrderTests.test_hidden_print_cannot_fill_order) ... ok
+test_partial_execution_and_cancel (test_extension.ObservedOrderTests.test_partial_execution_and_cancel) ... ok
+test_rounding_and_timestamp (test_extension.ObservedOrderTests.test_rounding_and_timestamp) ... ok
+test_visibility_censor_bounds (test_extension.ObservedOrderTests.test_visibility_censor_bounds) ... ok
+test_cluster_averages_instruments_before_dates (test_feed_study.FeedStudyTests.test_cluster_averages_instruments_before_dates) ... ok
+test_fixed_strata_order_and_tie (test_feed_study.FeedStudyTests.test_fixed_strata_order_and_tie) ... ok
+test_frozen_hash_rejects_replaced_bytes_with_equal_size (test_feed_study.FeedStudyTests.test_frozen_hash_rejects_replaced_bytes_with_equal_size) ... ok
+test_reweighting_factor_and_fee_cancellation (test_feed_study.FeedStudyTests.test_reweighting_factor_and_fee_cancellation) ... ok
+test_schedule_has_three_distinct_feeds_per_asset_day (test_feed_study.FeedStudyTests.test_schedule_has_three_distinct_feeds_per_asset_day) ... ok
+test_local_support_gate_detects_malformed_input (test_feed_study.Level4InputGateTests.test_local_support_gate_detects_malformed_input) ... ok
+test_anonymous_touch_can_credit_another_resting_order (test_publication.ObservedIdentityTests.test_anonymous_touch_can_credit_another_resting_order) ... ok
+test_aggressor_guard (test_publication.PublicationTests.test_aggressor_guard) ... ok
+test_fee_propagates (test_publication.PublicationTests.test_fee_propagates) ... ok
+test_marketability_rejected (test_publication.PublicationTests.test_marketability_rejected) ... ok
+test_off_touch_queue_does_not_assume_zero_ahead (test_publication.PublicationTests.test_off_touch_queue_does_not_assume_zero_ahead) ... ok
+test_scalar_and_vector (test_publication.PublicationTests.test_scalar_and_vector) ... ok
+test_valid_trade_windows_and_queue (test_publication.PublicationTests.test_valid_trade_windows_and_queue) ... ok
+test_calendar_crosses_year_without_day_shift (test_research.AcquisitionTests.test_calendar_crosses_year_without_day_shift) ... ok
+test_resume_and_verify_download (test_research.AcquisitionTests.test_resume_and_verify_download) ... ok
+test_unverified_source_is_refused (test_research.AcquisitionTests.test_unverified_source_is_refused) ... ok
+test_archive_inventory_streams_nested_gzip (test_research.Level4Tests.test_archive_inventory_streams_nested_gzip) ... ok
+test_binary_decoder_preserves_unsigned_oid_and_packing (test_research.Level4Tests.test_binary_decoder_preserves_unsigned_oid_and_packing) ... ok
+test_checkpoint_and_contiguous_sequence_required (test_research.Level4Tests.test_checkpoint_and_contiguous_sequence_required) ... ok
+test_crossed_and_negative_states_rejected (test_research.Level4Tests.test_crossed_and_negative_states_rejected) ... ok
+test_epoch_nanoseconds (test_research.Level4Tests.test_epoch_nanoseconds) ... ok
+test_fixed_point_and_sign (test_research.Level4Tests.test_fixed_point_and_sign) ... ok
+test_reconstruct_quantity_and_best_after_execution (test_research.Level4Tests.test_reconstruct_quantity_and_best_after_execution) ... ok
+test_truncation_detected (test_research.Level4Tests.test_truncation_detected) ... ok
+test_asof_never_matches_exact_or_future_clock (test_research.MarketTests.test_asof_never_matches_exact_or_future_clock) ... ok
+test_invalid_fresh_quote_is_not_skipped (test_research.MarketTests.test_invalid_fresh_quote_is_not_skipped) ... ok
+test_marketability_at_activation_or_notional_blocks_order (test_research.MarketTests.test_marketability_at_activation_or_notional_blocks_order) ... ok
+test_real_trade_sign_and_spread_decomposition (test_research.MarketTests.test_real_trade_sign_and_spread_decomposition) ... ok
+test_replay_strict_touch_partial_and_order_cap (test_research.MarketTests.test_replay_strict_touch_partial_and_order_cap) ... ok
+test_baseline_and_signal_paired_difference (test_research.StatisticalTests.test_baseline_and_signal_paired_difference) ... ok
+test_logistic_probabilities_sum_to_one_and_follow_order (test_research.StatisticalTests.test_logistic_probabilities_sum_to_one_and_follow_order) ... ok
+test_multiclass_loss_matches_manual_calculation (test_research.StatisticalTests.test_multiclass_loss_matches_manual_calculation) ... ok
+test_paired_bootstrap_seed_and_sign_flip (test_research.StatisticalTests.test_paired_bootstrap_seed_and_sign_flip) ... ok
+test_signed_break_even (test_research.StatisticalTests.test_signed_break_even) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.077s
+
+OK

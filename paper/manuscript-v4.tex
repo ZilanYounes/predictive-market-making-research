@@ -1,0 +1,177 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype,amsmath,amssymb,booktabs,graphicx}
+\usepackage[british]{babel}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks,pdfauthor={Zilan Younes},pdftitle={Predictive Information and Executed Value under Fill-Model Uncertainty}]{hyperref}
+\graphicspath{{../figures/v4/}}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.8}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.75}
+\newcommand{\tabledir}{generated-v4/}
+\title{Predictive Information and Executed Value under Fill-Model Uncertainty\\[.5em]
+\large A paired Hyperliquid feed study and an observed-order measurement diagnostic}
+\author{Zilan Younes\\[2pt]
+\small Cyprus University of Technology}
+\date{1 January 2027 \quad\textbullet\quad Working paper, version 0.4.1}
+\begin{document}
+\maketitle
+\begin{abstract}
+A directional forecast may improve while passive quoting remains economically unattractive. This study compares native best bid and offer (BBO) and Level~2-derived quote predictors and tests whether simulated relative gains survive matched executed exposure, causal lag controls and alternative fill assumptions. The evaluation covers 347,356 comparable five-second opportunities on 42 first-of-month asset-days across five Hyperliquid perpetuals. Under a strict-through trade-print scenario, current imbalance-directed quoting improves marked value relative to symmetric quoting by 0.3268 and 0.2413 basis points per scheduled opportunity in the two BTC/ETH half-years of 2026. At equal simulated exposure those differences become $-0.0071$ and $-0.0018$ bps. Positive matched differences under touch fills vanish or reverse when displayed size is treated as volume ahead. Twelve new AVAX/XRP asset-days show substantially smaller forecast-feed differences and a strict-through residual of 0.0020 bps. A separate diagnostic of 236,096 actual resting equity orders confirms that anonymous trade-print proxies disagree with order-ID-linked executions. None of the directional crypto scenarios produces positive marked value at the assumed 1.5 bps execution fee. The evidence supports a distinction between predictive information, participation and execution-model value; it does not identify live performance or counterfactual queue position.
+\end{abstract}
+\noindent\textbf{Keywords.} Market microstructure; order-book imbalance; fill uncertainty; adverse selection; matched exposure; passive quoting.
+
+\section{Research question and related work}
+A quote-based classifier is evaluated whenever the reference price at a future horizon is available. The value of a passive order, by contrast, depends on the event of execution, its size and its price relative to the subsequent mark. Directional predictability need not transfer to attractive execution. A quoted strategy can have smaller total marked losses simply because it trades less. Analysing only the raw difference conflates selection of exposure with value per unit of executed exposure.
+
+\citet{gould2016} study displayed imbalance and next-tick direction; \citet{cont2014} study order-flow imbalance and price impact. The economics of passive placement depend additionally on latency, adverse selection and queue position \citep{avellaneda2008,lehalle2017,moallemi2017,dixon2018}. The simple imbalance classifier and exposure accounting in this paper are not proposed as new models of these mechanisms.
+
+Two recent preprints sharpen the measurement problem. \citet{zhang2026} revisit a specific order-by-order feed-event interpretation and find that correcting phantom executions materially changes measured market-making performance. \citet{sisodiya2026} examines whether quoted strategy advantages survive volume matching, placebo signals and alternate fill assumptions on Binance perpetuals. The present analysis complements rather than replicates those studies: it pairs two Hyperliquid quote sources on both reference labels, combines an exposure decomposition with validation-trained controls and adds a distinct observed-order diagnostic on official equity samples. In particular, anonymous Hyperliquid prints do not contain the order lineage needed to reproduce the specific event correction in \citet{zhang2026}.
+
+The empirical questions are narrowly defined: (i) does changing predictor feed improve a common target across assets and reference definitions? (ii) does a current directional signal improve marked value after separating exposure from unit value? (iii) how much does that conclusion depend on the assumed fill rule? (iv) can anonymous fill proxies reproduce actual known-order outcomes in another dataset? The study reports negative as well as positive results. Prior releases used overlapping dates; version 0.4 is a retrospective extension, not a fully untouched discovery experiment.
+
+\section{Data and estimation design}
+\subsection{Crypto panel}
+Tardis.dev first-of-month samples provide native BBO (\texttt{book\_ticker}), L2-derived quotes (\texttt{quotes}) and public trades \citep{tardisHL,tardisTypes}. Native BBO refers to recorded exchange quote messages; the other series is derived from recorded L2 changes. A documented feed transition around June 2026 motivates separate BTC/ETH half-year reporting, but changes in market conditions and data delivery prevent a causal interpretation of the comparison. The native BBO is used for all simulated quote prices and marks; both BBO series are used for prediction targets.
+
+The fixed schedule includes 54 asset-days and 162 source files. Six SOL first days in July--December 2025 are used for model fitting (51,765 common windows). Six SOL first days in January--June 2026 calibrate activity controls (51,434 windows). The remaining 42 asset-days are evaluated in four cohorts (Table~\ref{tab:samples}). BTC/ETH and SOL evaluations reuse dates from prior analysis; AVAX/XRP July--December 2026 add twelve new asset-date cells. Because these share dates with other evaluation assets, they test cross-instrument transfer rather than independent calendar-time transfer. The design amendment was timestamped before acquiring these extra cells. This internal lock does not constitute external preregistration, and prior results influenced its design.
+
+\begin{table}[htbp]\centering\small
+\caption{Evaluation schedule and common availability. H1/H2 denote January--June and July--December 2026. Retention is relative to the original native-target, paired-feature mask.}
+\label{tab:samples}\input{generated-v4/sample.tex}
+\end{table}
+
+\subsection{Clock, eligibility and forecast}
+Use recorded local capture timestamps for both quote streams and trades. Each quote lookup uses the last strictly earlier event, at most five seconds old, with positive uncrossed prices and positive displayed quantities. Sample on a ten-second UTC grid with the decision endpoint five seconds later; the final eligible grid point also leaves the original nine-second comparison horizon within the day. Stable ordering and recorded trade-ID deduplication are specified in the pipeline. Ambiguous equal timestamps at activation and expiry are excluded from execution. The joint mask requires both feeds at decision and endpoint, and the native quote at $t-60$ seconds. The future endpoint is only used to define evaluable observations and score outcomes, not to choose the action. This yields a complete-case estimand, potentially conditioned on data availability.
+
+For feed $f$, define displayed imbalance and midpoint
+\[
+ I_t^f=\frac{q_{b,t}^f-q_{a,t}^f}{q_{b,t}^f+q_{a,t}^f},
+ \qquad m_t^f=\frac{b_t^f+a_t^f}{2}.
+\]
+The target for reference $r$ is $Y_t^r=\operatorname{sgn}(m_{t+5}^r-m_t^r)\in\{-1,0,1\}$. Four multinomial logistic regressions fit each predictor feed against each reference using training-only standardisation and fixed L2 penalty ($C=1$); the intercept estimates class frequencies with half-count smoothing. Evaluation uses multinomial log loss and Brier score (both archived); every cell comparison uses the same windows. The native-native direction is $s_t=\operatorname{sgn}(\hat p_+(I_t)-\hat p_-(I_t))$. Probabilities are not interpreted as calibrated fill probabilities.
+
+\section{Execution scenarios and estimands}
+\subsection{One-episode marked value}
+At $t$ schedule a native bid or ask at observed $b_t$ or $a_t$. All policies may allocate at most one side-equivalent quantity $Q_t=100/m_t$ in base units. After a stated activation lag, reject a marketable candidate or a candidate whose notional is below \$10. An order rests hypothetically until the fixed decision endpoint $t+5$ seconds. Eligible trades must occur strictly after activation and strictly before that endpoint, on the opposite aggressor side. The print tape gives prices and quantities but does not show the actual fill of our hypothetical order.
+
+Let $T$ denote strictly-through opposite-aggressor volume, $U$ same-price volume, and $A$ displayed size at activation on the quote's side. Four scenario quantities (before capping at $Q_t$) are
+\[
+\begin{array}{ll}
+\text{strict through}:&T,\\
+\text{touch}:&T+U,\\
+\text{displayed-queue proxy}:&T+\mathbf{1}_{\{p=\text{activation touch}\}}(U-A)_+,\\
+\text{quarter through}:&T/4.
+\end{array}
+\]
+All use 100 ms activation in the main comparison; strict through is repeated at 500 ms. Through and same-price quantities are disjoint, and the displayed proxy does not credit cancellations. Off-touch candidates receive no same-price volume in that proxy. None of these models identifies actual queue rank, and none is assumed to be a bound on true execution. Displayed size may overstate or understate the quantity ahead, particularly after latency or cancellations. Strict-through may miss valid actual executions; touch can allocate volume that went to another order. These assumptions are held identical across policy comparisons.
+
+For side $s\in\{-1,+1\}$ (ask/bid), simulated filled amount $F$, and quote price $p$, define
+\[
+ G_s=10^4\frac{sF(m_{t+5}^{\mathrm{native}}-p)}{100},\qquad
+ E_s=\frac{Fp}{100},\qquad V_s=G_s-f E_s ,
+\]
+where $f=1.5$ basis points is an assumed one-way fee, not a claim about a particular account tier. Gross ($f=0$) and net are both reported. $E$ is executed notional as a fraction of scheduled notional; $G,V$ are bps per scheduled opportunity. The common mark at the decision endpoint is not a five-second post-fill mark. The value is not liquidation P\&L: episodes reset, do not carry inventory, omit exit fees, funding, impact and exchange matching state. A two-sided baseline is a deterministic mixture of the full single-side candidates, not two simultaneous orders.
+
+\subsection{Controls for direction, activity and execution}
+The symmetric baseline assigns weights $(1/2,1/2)$ to the two candidate sides. Direction assigns all weight to the predicted side, or splits on a tie. The contemporaneous sign rule uses $\operatorname{sgn}(I_t)$ instead of fitted probabilities. Its causal placebo uses the same fitted rule on $I_{t-60}$ rather than a circular or future shift. The magnitude-only rule abstains when $|I_t|$ exceeds the training median; direction-plus-magnitude and lag-plus-current-magnitude use the same gate, allowing side selection to be compared conditional on that activity rule. This is abstention, not literal spread widening. No unverified quote offsets or tick-size histories are imputed.
+
+Two further controls thin the symmetric baseline using validation data only. Fixed thinning retains the ratio of signal to symmetric exposure in the validation set, clipped to $[0,1]$. Stratification splits decision spread and log displayed notional at development medians into four bins and fits retention per bin and scenario. This deterministic fractional weighting estimates a mixture rather than a random trade path. Actual test exposures can differ, so neither prospective control is called exactly matched.
+
+For each asset-day, let $\bar V_D,\bar E_D$ and $\bar V_B,\bar E_B$ be scheduled-window means for direction and symmetric mixture. With $r=\bar E_D/\bar E_B$ when $\bar E_B>0$,
+\[
+\underbrace{\bar V_D-\bar V_B}_{\Delta}
+=\underbrace{\bar V_D-r\bar V_B}_{R\,\text{(equal exposure)}}
++\underbrace{(r-1)\bar V_B}_{A\,\text{(activity)}}.
+\]
+The equal-exposure residual is $R=\bar G_D-r\bar G_B$, independent of the common linear fee. This is an ex-post accounting identity, not a feasible strategy and not causal identification. Normalised $\bar V/\bar E$ is separately reported. Group exposure-weighted unit value uses the ratio of group-average net and exposure, not the mean of daily ratios.
+
+For comparison, fit a training-only conditional hurdle under strict-through fills: logistic probability of any simulated execution times ridge conditional net marked value. A direct ridge model predicts candidate net value without factorisation. Both use side-signed imbalance, spread, log displayed notional, quote age and side; all regressions use fixed regularisation and training-only scaling. Select the higher predicted value only when positive; otherwise abstain. These models predict scenario outputs and are intentionally not treated as actual fill classifiers.
+
+\subsection{Estimation and uncertainty}
+All policy means and differences are calculated by asset-day, then averaged equally across assets within a shared UTC date and equally across dates. Each cohort supplies six date clusters, not hundreds of thousands of independent decisions. The archive reports all 12 policies, five execution scenarios, four paired forecast combinations, date-level contrasts and leave-one-date-out sensitivity. Descriptive 95\% intervals enumerate the $6^3$ circular concatenations of three adjacent two-date blocks. Exact two-sided sign-flip p-values enumerate $2^6$ date sign patterns; symmetry and exchangeability are not established. The few dates, dependence across assets and repeated contrasts preclude confirmatory significance or population-effect claims. Intervals describe sensitivity to the observed dates rather than calibrated uncertainty over all market regimes.
+
+\section{Results}
+\subsection{Forecast transfer is conditional on reference and asset}
+\begin{table}[htbp]\centering\small
+\caption{Mean five-second multinomial log loss (lower is better). Each predictor is trained separately against each target. Negative final-column values favour native BBO.}
+\label{tab:forecast}\input{generated-v4/forecast.tex}
+\end{table}
+Both feeds beat the intercept on the matched BTC/ETH and SOL observations, with native imbalance lower in log loss for both reference definitions (Table~\ref{tab:forecast}). New AVAX/XRP observations are different: native-target loss is 1.09473 versus 1.09504, while the L2 target favours the L2 predictor (1.09314 versus 1.09586). The native feed's comparative advantage therefore does not generalise unconditionally to the added assets. The two reference directions agree on approximately 93.5\% of the added cohort's date-averaged windows, compared with about 95.8--96.7\% in the others. Joint availability is also lower in the added cohort (Table~\ref{tab:samples}). None of the comparisons estimates a causal consequence of changing feeds live.
+\begin{figure}[htbp]\centering
+\includegraphics[width=.94\linewidth]{forecast.pdf}
+\caption{Native minus L2 forecast loss, comparing predictor sources at each fixed label definition. The AVAX/XRP result reverses with the target.}
+\end{figure}
+
+\subsection{Raw relative advantage is not net executed value}
+\begin{table}[htbp]\centering\small
+\caption{Primary strict-through comparison at 100 ms, 1.5 bps fee; all values in bps per scheduled opportunity. The activity and residual columns sum to raw.}
+\label{tab:strict}\input{generated-v4/strict.tex}
+\end{table}
+Table~\ref{tab:strict} separates a large raw difference from the much smaller equal-exposure residual. For BTC/ETH H1 the raw difference is +0.3268 bps; the activity term is +0.3339 and the residual is $-0.0071$. In H2 the raw difference is +0.2413 and residual $-0.0018$. Direction wins against the 60-second lag on the scheduled denominator, but loses to the validation-trained stratified symmetric control on both BTC/ETH periods and the new AVAX/XRP cohort. The lag comparison alone cannot isolate value per executed unit when the total executed exposures differ. Magnitude-only abstention also reduces marked losses compared with the symmetric baseline. These observations are consistent with an activity explanation, not evidence that imbalance contains no predictive information.
+
+\begin{table}[htbp]\centering\small
+\caption{Primary scenario: equal-exposure residual, descriptive circular-block interval and two-sided sign-flip statistic. Positive dates count cohort date averages above zero.}
+\label{tab:uncert}\input{generated-v4/uncert.tex}
+\end{table}
+The new transfer residual is only +0.0020 bps. Its descriptive interval excludes zero but its sign-flip statistic is 0.375; neither establishes a robust effect. BTC/ETH H1 has five negative dates and a sign-flip statistic of 0.0625. The intervals and exact enumeration answer different finite-sample questions and must not be interpreted as interchangeable tests.
+\begin{table}[htbp]\centering\small
+\caption{Primary scenario execution fractions and net bps per executed notional. Gap is signal exposure minus stratified control exposure. Ratio-of-means unit value; matching is not exact on evaluation days.}
+\label{tab:exposure}\input{generated-v4/exposure.tex}
+\end{table}
+
+\subsection{Fill sensitivity changes the interpretation}
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{execution.pdf}
+\caption{A. Raw advantage contracts toward zero after equal-exposure attribution under strict-through replay. B. A positive residual under touch fills becomes near zero or negative when displayed size is deducted from at-price volume. Both use the same opportunity grid.}
+\label{fig:execution}
+\end{figure}
+Unrestricted touch fills create positive matched residuals in all four cohorts, ranging from +0.0414 to +0.1964 bps. When displayed size is deducted, all four become negative (Table~\ref{tab:fills}). Changing the strict-through participation fraction or activation latency likewise does not reveal a substantial stable positive residual. These contrasts identify fill-model sensitivity, not which scenario is correct.
+\begin{table}[htbp]\centering\small
+\caption{Equal-exposure residual in bps per scheduled opportunity, by fill-model assumption.}
+\label{tab:fills}\input{generated-v4/fills.tex}
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Directional gross marked value in bps per scheduled opportunity (zero execution fee). At 1.5 bps all directional cohort-scenario values are negative.}
+\label{tab:gross}\input{generated-v4/gross.tex}
+\end{table}
+Even the two positive BTC/ETH touch gross marks (0.0328 and 0.0660 bps) become negative after the assumed one-way fee. Strict and displayed-queue gross marks are negative in all four cohorts, before exit costs and without inventory risk. The hurdle elects to abstain under the evaluated inputs; direct ridge yields small negative marked values. No quoting supplies a zero benchmark. All policy-level results, including the sign and matched-activity ablations, are available for the five scenarios. Table~\ref{tab:policies} shows the primary comparison.
+\begin{table}[htbp]\centering\small
+\caption{All policy net values in the primary strict-through scenario, bps per scheduled opportunity. No quote is a feasible zero-mark benchmark within this episode model.}
+\label{tab:policies}\input{generated-v4/policies.tex}
+\end{table}
+
+\section{Observed-order diagnostic}
+Use the three ten-level LOBSTER sample days for AAPL, MSFT and AMZN (21 June 2012, a single shared trading date) \citep{lobster}. The message type for a visible resting-order execution includes order ID, quantity, price and direction. In contrast with anonymous crypto trades, this allows direct linkage to an actual historical submission. The data cover 1,338,904 messages across the three symbols.
+
+Select unique positive-ID submissions at the prevailing same-side best price; require valid displayed coverage while alive, positive quantities, matching linked prices and sides and no partial cancellation. Follow each actual order until the earlier of five seconds and a terminal event, including a terminal execution but excluding a terminal cancellation. Compute linked filled shares and independently apply anonymous visible-print proxies within the same realised at-risk interval: same-price plus through, strictly through, and through plus at-price volume above displayed amount immediately before the order's submission. This is an outcome-conditioned diagnostic because actual lifetime and visibility enter selection and follow-up. It is not a prospective strategy or counterfactual queue reconstruction.
+
+\begin{table}[htbp]\centering\small
+\caption{Known eligible orders and quantity-weighted fill fractions in the realised at-risk window. The strict-through proxy returns zero for every sample.}
+\label{tab:observed}\input{generated-v4/observed.tex}
+\end{table}
+\begin{figure}[htbp]\centering
+\includegraphics[width=.94\linewidth]{identity.pdf}
+\caption{Actual ID-linked executions versus anonymous quantity proxies. The historical equity result is a measurement diagnostic, not validation of the Hyperliquid fill rules.}
+\end{figure}
+\begin{table}[htbp]\centering\small
+\caption{False-positive (FP) and false-negative (FN) counts for any fill, relative to linked visible fills. Touch has no false negatives and strict has no false positives in this selected sample by construction.}
+\label{tab:misclass}\input{generated-v4/misclass.tex}
+\end{table}
+Touch credits 16,238 known orders that did not have a linked visible fill during their realised lifetime, among eligible orders. The displayed-size proxy greatly reduces these false positives but misses 7,310 filled orders; strictly through misses all 12,973 filled orders in this sample. Linked fill fractions are 17.83\%, 2.80\% and 9.15\%, while touch produces 20.61\%, 6.14\% and 10.95\% (Table~\ref{tab:observed}). The observed zero strict-through quantities are a feature of the selected actual-order risk windows, not a general statement about trade-through fills. This example demonstrates how missing identity and lifecycle information can change the measured outcome even before constructing a trading policy. A separate synthetic check rejects treating an execution at a price different from an order's resting price as depletion of that order; it is not evidence that the specific ES feed issue in \citet{zhang2026} occurs in either dataset used here.
+
+\section{Interpretation, limitations and reproducibility}
+The paired experiment shows that predictive information and executed value can move differently. Most of the primary raw advantage in all four cohorts is attributable to fewer simulated executed dollars under a negative-value baseline. The remaining effect is small and sensitive to the rule that maps observed prints to hypothetical fills. Even the direct action-value benchmark does not establish a positive net opportunity. These are useful limitations rather than grounds to select the most favourable scenario.
+
+\paragraph{Scope.} The data consist of non-random first-of-month samples, not contiguous market sessions or an independent prospective panel. Five-second marks are complete-case, fees are hypothetical and the episodes omit actual queue position, cancellations of hypothetical orders, impact, correlated fills, inventories, funding and exits. Synthetic guards and a different equity market cannot establish a valid crypto matching engine. The Hyperliquid order-by-order archive described by \citet{albersPaper2026,albersData2026} was not acquired in the working environment. A future study should verify a complete native event-sequence dataset, establish the exact semantics of resting and aggressing execution records, benchmark observed-order fill and censoring predictions, and then evaluate prospective held-out periods with inventory and round-trip costs. Until then, no recommendation to trade and no live-return or queue-ranking claim follows.
+
+\paragraph{Reproducibility and availability.} The public package includes frozen source URLs and cryptographic digests; acquisition scripts; an internally timestamped protocol; executable Python source and tests; date-level outcomes; generated tables and figures; and a technical verification report. The 162 crypto provider files and three LOBSTER archives were retrieved and hash-checked in the v0.4 reference run. Raw provider data and fitted parameters are not redistributed. The complete analysis can be rerun locally with authorised access to the frozen inputs; fitted state is regenerated and kept outside version control. The original two reference runs produced identical digests for five crypto outputs and the separate observed-order diagnostic. The public summary omits fitted state; no new full source replay is claimed for this packaging revision. Numerical checks do not constitute independent peer review or validation of hypothetical execution.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

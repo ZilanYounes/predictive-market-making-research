@@ -1,0 +1,23 @@
+{
+  "symbol": "SOL",
+  "first_month": "2025-01",
+  "last_month": "2026-12",
+  "development_end": "2025-12-01",
+  "validation_end": "2026-06-01",
+  "grid_seconds": 10,
+  "horizon_seconds": 5,
+  "quote_max_age_seconds": 5,
+  "markout_seconds": [1, 5, 30],
+  "comparison_horizons_seconds": [1, 5, 9],
+  "latencies_ms": [0, 100, 500],
+  "fees_bps": [-1, 0, 1.5, 3],
+  "primary_latency_ms": 100,
+  "primary_fee_bps": 1.5,
+  "order_size_sol": 1,
+  "minimum_notional": 10,
+  "bootstrap_reps": 10000,
+  "bootstrap_seed": 42017,
+  "workers": 3,
+  "free_disk_floor_gib": 4,
+  "max_partition_mib": 256
+}

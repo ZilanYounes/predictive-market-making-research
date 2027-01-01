@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this research package and the original data sources."
+type: software
+title: "Predictive Information and Executed Value under Fill-Model Uncertainty"
+authors:
+  - family-names: Younes
+    given-names: Zilan
+version: 0.4.1
+date-released: 2027-01-01
+keywords:
+  - market microstructure
+  - execution conditioning
+  - adverse selection
+  - Hyperliquid
+preferred-citation:
+  type: report
+  title: "Predictive Information and Executed Value under Fill-Model Uncertainty"
+  authors:
+    - family-names: Younes
+      given-names: Zilan
+  year: 2027
+  notes: "Independent research working paper."

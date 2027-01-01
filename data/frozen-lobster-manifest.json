@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "symbol": "AAPL",
+      "url": "https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_AAPL_2012-06-21_10.zip",
+      "file": "LOBSTER_SampleFile_AAPL_2012-06-21_10.zip",
+      "bytes": 7318779,
+      "sha256": "326839316d67d7819ca0541ffdf73cdb044d6ae4105cce0ef9c615e8848e9d43",
+      "members": [
+        "AAPL_2012-06-21_34200000_57600000_orderbook_10.csv",
+        "AAPL_2012-06-21_34200000_57600000_message_10.csv",
+        "LOBSTER_SampleFiles_ReadMe.txt"
+      ]
+    },
+    {
+      "symbol": "MSFT",
+      "url": "https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_MSFT_2012-06-21_10.zip",
+      "file": "LOBSTER_SampleFile_MSFT_2012-06-21_10.zip",
+      "bytes": 8956947,
+      "sha256": "0825e00ec83cb8ac8b53fd1efb7f2138b7848659e625c49621ebd9b55757be4c",
+      "members": [
+        "MSFT_2012-06-21_34200000_57600000_orderbook_10.csv",
+        "MSFT_2012-06-21_34200000_57600000_message_10.csv",
+        "LOBSTER_SampleFiles_ReadMe.txt"
+      ]
+    },
+    {
+      "symbol": "AMZN",
+      "url": "https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_AMZN_2012-06-21_10.zip",
+      "file": "LOBSTER_SampleFile_AMZN_2012-06-21_10.zip",
+      "bytes": 4814504,
+      "sha256": "5cff62a609b27aef82285382ad646c4c2facc0a692a60bedda633de64c4aa54f",
+      "members": [
+        "AMZN_2012-06-21_34200000_57600000_orderbook_10.csv",
+        "AMZN_2012-06-21_34200000_57600000_message_10.csv",
+        "LOBSTER_SampleFiles_ReadMe.txt"
+      ]
+    }
+  ]
+}

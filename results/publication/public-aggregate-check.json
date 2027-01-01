@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "fee_identity": 2520,
+    "per_executed": 2100,
+    "no_execution": 420,
+    "paired_identity": 1260,
+    "cohort_count": 4,
+    "daily_weighting": 1200
+  },
+  "max_abs_error": {
+    "fee_identity": 4.440892098500626e-16,
+    "per_executed": 0.0,
+    "no_execution": 0.0,
+    "paired_identity": 1.1102230246251565e-16,
+    "cohort_count": 0.0,
+    "daily_weighting": 2.220446049250313e-16
+  },
+  "scope": "Public aggregate accounting and date weighting only; no raw replay."
+}

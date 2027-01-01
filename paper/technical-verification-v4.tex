@@ -1,0 +1,70 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype,booktabs,amsmath}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\title{Technical verification\\[.3em]\large Predictive Information and Executed Value under Fill-Model Uncertainty}
+\author{Verification record for version 0.4.1}
+\date{1 January 2027}
+\begin{document}
+\maketitle
+\textbf{Status.} Public working-paper release; not externally reviewed. This note records computational checks and limitations, not certification of actual exchange execution.
+\section*{1. Verification ledger}
+\begin{center}\small
+\begin{tabular}{p{.61\linewidth}r}
+\toprule
+Check & Result\\\midrule
+Frozen crypto source files (native, L2, trade) & 162/162 matched\\
+Frozen LOBSTER source archives & 3/3 matched\\
+Development / validation decisions & 51,765 / 51,434\\
+Joint evaluation decisions / asset-days & 347,356 / 42\\
+Eligible actual resting equity orders & 236,096\\
+Automated unit tests & 45 passed\\
+Scalar versus vector replay quantity checks & 36,338 passed\\
+Aggregate accounting / weighting checks & 7,504 passed\\
+Raw CSV decision, label, and replay checks & 144 passed\\
+Repeated numerical runs & 2 per pipeline\\
+Repeated aggregate artifacts & 6/6 identical\\
+\bottomrule
+\end{tabular}
+\end{center}
+The scalar verifier independently enumerates eligible trades on index-stratified and execution-covered episodes, including both sides and all five scenarios. It agrees with the vectorised replay to $3.20\times 10^{-14}$ base units in absolute quantity error. Synthetic tests cover marketable-candidate rejection, at-touch depletion, strict and touch print eligibility, latency boundaries, fee propagation, and the difference between another resting order's print and a linked fill. These check arithmetic and declared scenarios, not actual exchange fills.
+
+Separate raw Decimal CSV replay consumes the original capture clocks, quote sizes, deduplicated trade messages and the archived fitted crossover rather than calling the normalised replay code. It covers BTC (1 July 2026, 8,633 windows), AVAX (1 July 2026, 8,036) and XRP (1 December 2026, 8,361), comparing original and common mask counts, label agreement and 135 gross, exposure and net outputs over three policies and five scenarios. Maximum raw replay discrepancy: $1.50\times10^{-15}$ in reported units; counts and agreement match. It does not independently refit the four classifiers or check every raw day. Aggregate verification separately recomputes 2,520 fee identities, 2,520 per-executed or zero-execution checks, 1,260 paired identities, four counts and 1,200 date-weighted means. Maximum aggregate error: $4.45\times10^{-16}$.
+
+\section*{2. Repeatability and material changes}
+The two complete crypto runs produce identical SHA-256 digests for five aggregate files. Two executions of the LOBSTER observed-order diagnostic produce identical JSON bytes. The v0.4.1 public hash receipt retains five unchanged reference digests and records the digest of the summary after removing fitted state. A new complete source replay has not been run for this packaging revision. The reference environment is CPython 3.12.16 on Linux x86-64 with pinned numerical packages (see \texttt{requirements.txt} and \texttt{docs/reproduce-v4.md}). Repeatability in that same environment does not imply bitwise equivalence on all platforms.
+
+The source-level review corrected a latent fee-forwarding issue in the earlier weighted-metric helper: non-default fee values now propagate from the replay output to aggregated values. Earlier main 1.5 bps results are not changed by this correction alone. The amended design requires valid endpoints from both quote references and a valid 60-second historical state; therefore headline counts and results are deliberately not identical to version 0.3. The 36 extra frozen AVAX/XRP files form a new cross-instrument panel but do not add independent calendar dates. The protocol is a timestamped retrospective amendment after seeing prior results.
+
+\section*{3. Evidence boundaries and release gates}
+\begin{center}\small
+\begin{tabular}{p{.36\linewidth}p{.55\linewidth}}
+\toprule
+Gate & Outcome\\\midrule
+Source provenance & Passed for included samples; URLs, sizes and hashes frozen.\\
+Clock and arithmetic & Passed for declared scenario implementation and specified selected raw checks.\\
+Activity and placebo controls & Implemented with calibration on development/validation data only; test exposure mismatch reported.\\
+Execution identity & Passed linked-order measurement diagnostic on separate LOBSTER sample; not crypto matching-engine validation.\\
+Generalised profitability & Not established. All directional scenarios negative after assumed fee.\\
+True crypto queue reconstruction & Not passed; primary order-by-order archive not obtained.\\
+Prospective calendar validation & Not passed; prior calendar dates reused.\\
+Independent replication / review & Not performed.\\
+\bottomrule
+\end{tabular}
+\end{center}
+The strict-through model is not a guaranteed lower bound, and the touch model is not an empirically validated execution rule. The displayed-size proxy ignores cancellations and deeper queue structure. The magnitude-only activity test uses abstention, not literal spread widening. No continuous inventory, true fill rank, live trading result, or round-trip realised P\&L is reported. The actual-order equity diagnostic is conditional on realised lifetime and visible coverage.
+
+\section*{4. Reproduction and publication checklist}
+The included repository has the acquisition scripts, frozen manifests, code, tests, aggregate output, vector figures and LaTeX source. Raw market-provider files and fitted state are excluded; the original terms govern download and use. The fitted state is regenerated locally during full reproduction and excluded from version control. Run from the repository root with Python 3.12:
+\begin{verbatim}
+python -m pip install -r requirements.txt
+python scripts/reproduce_v4.py --repeat --pdf
+\end{verbatim}
+Use \texttt{--cached} with verified local files, or \texttt{--outputs-only --pdf} to regenerate documents from the supplied aggregate results. The latter is not a source-data replication.
+Before public submission, review and independently understand the calculations, confirm author/affiliation and venue attribution requirements, check provider terms and repository licence, and invite expert review. A stronger market-making claim requires authenticated order-level event data, correctly linked resting executions, genuine prospective holdout dates and inventory-aware cost accounting. The manuscript's conclusions are restricted accordingly.
+\end{document}

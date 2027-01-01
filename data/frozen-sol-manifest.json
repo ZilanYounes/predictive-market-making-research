@@ -1,0 +1,467 @@
+{
+  "provider": "Tardis.dev",
+  "instrument": "SOL",
+  "venue": "Hyperliquid",
+  "clock": "UTC",
+  "selection": [
+    "2025-01-01",
+    "2025-02-01",
+    "2025-03-01",
+    "2025-04-01",
+    "2025-05-01",
+    "2025-06-01",
+    "2025-07-01",
+    "2025-08-01",
+    "2025-09-01",
+    "2025-10-01",
+    "2025-11-01",
+    "2025-12-01",
+    "2026-01-01",
+    "2026-02-01",
+    "2026-03-01",
+    "2026-04-01",
+    "2026-05-01",
+    "2026-06-01",
+    "2026-07-01",
+    "2026-08-01",
+    "2026-09-01",
+    "2026-10-01",
+    "2026-11-01",
+    "2026-12-01"
+  ],
+  "access_terms": "https://docs.tardis.dev/legal/terms-of-service",
+  "files": [
+    {
+      "file": "2025-01-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/01/01/SOL.csv.gz",
+      "bytes": 1924569,
+      "provider_md5": "7495ca37291aa08f4e5c890947179f7e",
+      "md5": "7495ca37291aa08f4e5c890947179f7e",
+      "sha256": "61858672038a679e45193d16ff160031c6629ffe7a4da21790fc247eb524d76f",
+      "verified_utc": "2026-12-31T18:12:02.710916+00:00"
+    },
+    {
+      "file": "2025-01-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/01/01/SOL.csv.gz",
+      "bytes": 593118,
+      "provider_md5": "dd8382be0456643fe2146ad8440f1c32",
+      "md5": "dd8382be0456643fe2146ad8440f1c32",
+      "sha256": "92f147fd61c633e85f9459ead681dd8305668bc24777e70b60a0236fbad596a0",
+      "verified_utc": "2026-12-31T18:12:01.524858+00:00"
+    },
+    {
+      "file": "2025-02-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/02/01/SOL.csv.gz",
+      "bytes": 2174401,
+      "provider_md5": "19b9469273f846f137a0b39bb338031d",
+      "md5": "19b9469273f846f137a0b39bb338031d",
+      "sha256": "8880035c389a9cafeeee7b55c5944db307cfe6e92200585150528d711c7d5ff1",
+      "verified_utc": "2026-12-31T18:12:02.186215+00:00"
+    },
+    {
+      "file": "2025-02-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/02/01/SOL.csv.gz",
+      "bytes": 1872112,
+      "provider_md5": "7e21a6c2b306296d8eaf8eedff2dfc3f",
+      "md5": "7e21a6c2b306296d8eaf8eedff2dfc3f",
+      "sha256": "cd574c813e30ff31cf3e1acff01cc43f294aa3b490dc3a2ca00724be05d6a103",
+      "verified_utc": "2026-12-31T18:12:11.960168+00:00"
+    },
+    {
+      "file": "2025-03-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/03/01/SOL.csv.gz",
+      "bytes": 2443429,
+      "provider_md5": "a8ab56b93be674f02c3ac90de099f674",
+      "md5": "a8ab56b93be674f02c3ac90de099f674",
+      "sha256": "5bbf061a667e9d141c9283f238ff2f0530446daf81ad836ad899decb7dbd8eb0",
+      "verified_utc": "2026-12-31T18:12:12.435554+00:00"
+    },
+    {
+      "file": "2025-03-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/03/01/SOL.csv.gz",
+      "bytes": 2004163,
+      "provider_md5": "b6b1dca168c03aa85b3c1babc05f1fdb",
+      "md5": "b6b1dca168c03aa85b3c1babc05f1fdb",
+      "sha256": "f55d2c9f100c9693c28ec31a71b5f76edef844c094c874d2ecf03466d8a3368c",
+      "verified_utc": "2026-12-31T18:12:11.998264+00:00"
+    },
+    {
+      "file": "2025-04-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/04/01/SOL.csv.gz",
+      "bytes": 2398086,
+      "provider_md5": "b372ea0edb791c29d734a6bee563946b",
+      "md5": "b372ea0edb791c29d734a6bee563946b",
+      "sha256": "c2baa58c470d9f49d4ebc6144c377f781b75e20272e8a6c8e55ca0fec1357e23",
+      "verified_utc": "2026-12-31T18:12:21.732122+00:00"
+    },
+    {
+      "file": "2025-04-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/04/01/SOL.csv.gz",
+      "bytes": 1573983,
+      "provider_md5": "882ce37e08722e7bc9b426f0d380715e",
+      "md5": "882ce37e08722e7bc9b426f0d380715e",
+      "sha256": "2412714e0cea13754e126caece7c40dd013838a336612f102b6ad8b27af59245",
+      "verified_utc": "2026-12-31T18:12:21.645037+00:00"
+    },
+    {
+      "file": "2025-05-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/05/01/SOL.csv.gz",
+      "bytes": 2299779,
+      "provider_md5": "f29901550e98bd9d57e73cee5a0f83b7",
+      "md5": "f29901550e98bd9d57e73cee5a0f83b7",
+      "sha256": "61ba06025f18b8561e3ba4bea4c6e4d9d737d1130db53ba3f32c0e9160596490",
+      "verified_utc": "2026-12-31T18:12:21.746951+00:00"
+    },
+    {
+      "file": "2025-05-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/05/01/SOL.csv.gz",
+      "bytes": 1604213,
+      "provider_md5": "0cc04e06cf753217671870e54d58d4cf",
+      "md5": "0cc04e06cf753217671870e54d58d4cf",
+      "sha256": "913e155a8428ef908a959bd1fa0f83453a746062709370950c535e40c8c761c4",
+      "verified_utc": "2026-12-31T18:12:31.001132+00:00"
+    },
+    {
+      "file": "2025-06-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/06/01/SOL.csv.gz",
+      "bytes": 2284275,
+      "provider_md5": "177c43ccf1954298a6e1b8f685be334d",
+      "md5": "177c43ccf1954298a6e1b8f685be334d",
+      "sha256": "f746a8abe5360c02b2283f3f89a44522a9a7f29adf17aaea0d87024ed557513c",
+      "verified_utc": "2026-12-31T18:12:31.206580+00:00"
+    },
+    {
+      "file": "2025-06-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/06/01/SOL.csv.gz",
+      "bytes": 1299948,
+      "provider_md5": "2f847f8e1b28c2033511ba84650c53ef",
+      "md5": "2f847f8e1b28c2033511ba84650c53ef",
+      "sha256": "c4bc7548184b8fdb2e290db90afb331426519d27728bcdd2ab73fb9cc9a386de",
+      "verified_utc": "2026-12-31T18:12:31.046984+00:00"
+    },
+    {
+      "file": "2025-07-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/07/01/SOL.csv.gz",
+      "bytes": 2330226,
+      "provider_md5": "93ecd774113207fa461a000bea3afc2e",
+      "md5": "93ecd774113207fa461a000bea3afc2e",
+      "sha256": "60e5ea5696845593e78d7b49bd8805cbde2bbda10d0d591a0580995f9f376447",
+      "verified_utc": "2026-12-31T18:12:40.823072+00:00"
+    },
+    {
+      "file": "2025-07-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/07/01/SOL.csv.gz",
+      "bytes": 2513477,
+      "provider_md5": "d5cc61528efef956f4a77651192b0c56",
+      "md5": "d5cc61528efef956f4a77651192b0c56",
+      "sha256": "725c2a093a5018c91f23207478efce088aa8421c0a5a8a7f575eff6f74170b94",
+      "verified_utc": "2026-12-31T18:12:41.156615+00:00"
+    },
+    {
+      "file": "2025-08-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/08/01/SOL.csv.gz",
+      "bytes": 2751085,
+      "provider_md5": "b26e07740422413d135aef88272c2742",
+      "md5": "b26e07740422413d135aef88272c2742",
+      "sha256": "b1a766d967789a059c2ad53969b0142bc7219533b24887a20db555e6d3b7fea5",
+      "verified_utc": "2026-12-31T18:12:40.896902+00:00"
+    },
+    {
+      "file": "2025-08-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/08/01/SOL.csv.gz",
+      "bytes": 4918958,
+      "provider_md5": "431cf7e958710adf56b7a6f23d856ad3",
+      "md5": "431cf7e958710adf56b7a6f23d856ad3",
+      "sha256": "100c8af7b6e1cf1626b99ddc28dca663e1ed5f793baa08a62e85c910babc472d",
+      "verified_utc": "2026-12-31T18:12:50.843687+00:00"
+    },
+    {
+      "file": "2025-09-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/09/01/SOL.csv.gz",
+      "bytes": 2721226,
+      "provider_md5": "93a5c45dcd1cf2dcf9e0b716b01c8d4f",
+      "md5": "93a5c45dcd1cf2dcf9e0b716b01c8d4f",
+      "sha256": "75a5f6f3d09986d6d54ca1d58cdaedec25e5d1ea619c6d4ed66811493f7ff49c",
+      "verified_utc": "2026-12-31T18:12:51.119036+00:00"
+    },
+    {
+      "file": "2025-09-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/09/01/SOL.csv.gz",
+      "bytes": 3574351,
+      "provider_md5": "a876af2f47ae29f4845e14a7fff5ab4e",
+      "md5": "a876af2f47ae29f4845e14a7fff5ab4e",
+      "sha256": "2833ea79f26012ec8cc92cef6aba8e1eb1d1ef53655f53eff37151954cdf9e8c",
+      "verified_utc": "2026-12-31T18:12:50.781853+00:00"
+    },
+    {
+      "file": "2025-10-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/10/01/SOL.csv.gz",
+      "bytes": 2576779,
+      "provider_md5": "b52600f52a9346ac7588a73304b05db2",
+      "md5": "b52600f52a9346ac7588a73304b05db2",
+      "sha256": "1787154d1e23a87a003096614d901c596af9c40b5d444c8ab9c43e76b6d0eb80",
+      "verified_utc": "2026-12-31T18:13:00.987393+00:00"
+    },
+    {
+      "file": "2025-10-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/10/01/SOL.csv.gz",
+      "bytes": 2713180,
+      "provider_md5": "3c39db10a47f4f03bfdb0e67f8f84aba",
+      "md5": "3c39db10a47f4f03bfdb0e67f8f84aba",
+      "sha256": "34527c010713f76c461b0a6f5d20cfbf160de0d1fdbedb2e7d633d3b5ea73aa6",
+      "verified_utc": "2026-12-31T18:13:01.186707+00:00"
+    },
+    {
+      "file": "2025-11-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/11/01/SOL.csv.gz",
+      "bytes": 2337892,
+      "provider_md5": "7dcbcea38a7378eaeb66052cf2cca5f9",
+      "md5": "7dcbcea38a7378eaeb66052cf2cca5f9",
+      "sha256": "a2f8b0c7af029d6e5481316373633184284bf445e50c99cbf31abdf3d19b2e0b",
+      "verified_utc": "2026-12-31T18:13:00.946760+00:00"
+    },
+    {
+      "file": "2025-11-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/11/01/SOL.csv.gz",
+      "bytes": 1699548,
+      "provider_md5": "f8cd050fd96d45a3968ff7ff8c5e87f0",
+      "md5": "f8cd050fd96d45a3968ff7ff8c5e87f0",
+      "sha256": "d43c84ee2fb366985af24b7850c358a063f36f638112e19c816b5cf8ad9b489e",
+      "verified_utc": "2026-12-31T18:13:11.090284+00:00"
+    },
+    {
+      "file": "2025-12-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2025/12/01/SOL.csv.gz",
+      "bytes": 2690433,
+      "provider_md5": "576f95e812e917236eb926032ac0a090",
+      "md5": "576f95e812e917236eb926032ac0a090",
+      "sha256": "8e80fc1c9178cf02423a2ed79e4df174ed83198e20bdcc8f12225d67e8d1e47f",
+      "verified_utc": "2026-12-31T18:13:03.616545+00:00"
+    },
+    {
+      "file": "2025-12-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2025/12/01/SOL.csv.gz",
+      "bytes": 2920559,
+      "provider_md5": "76384a29a7b9297c26ab99e4db18a862",
+      "md5": "76384a29a7b9297c26ab99e4db18a862",
+      "sha256": "37329931808b922eba7bf18cb0bb713914a29f013a5fa1eb93b3b796183f5ffd",
+      "verified_utc": "2026-12-31T18:13:03.602450+00:00"
+    },
+    {
+      "file": "2026-01-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/01/01/SOL.csv.gz",
+      "bytes": 1990257,
+      "provider_md5": "15149a5bbedc1c8c2151228f853e674f",
+      "md5": "15149a5bbedc1c8c2151228f853e674f",
+      "sha256": "d0f22d5647a6308a6dc45bb045fcabe8c05cf99f8b69aa12940bcc6aa9b95dd6",
+      "verified_utc": "2026-12-31T18:13:14.167467+00:00"
+    },
+    {
+      "file": "2026-01-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/01/01/SOL.csv.gz",
+      "bytes": 667038,
+      "provider_md5": "eddba0fae8d09cd741e6b5ab714fcc37",
+      "md5": "eddba0fae8d09cd741e6b5ab714fcc37",
+      "sha256": "645d07c31b3a27763fcf7e09ddfec1900c21b851b6a0a2d7ca038afeef75b6a4",
+      "verified_utc": "2026-12-31T18:13:13.912570+00:00"
+    },
+    {
+      "file": "2026-02-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/02/01/SOL.csv.gz",
+      "bytes": 2599804,
+      "provider_md5": "77c228545d8d8c73fa79a248e68815a0",
+      "md5": "77c228545d8d8c73fa79a248e68815a0",
+      "sha256": "8985aedf6c8651dd59888642d8a1dd4ee166ebc96c2931a878b270dfdb2dc476",
+      "verified_utc": "2026-12-31T18:13:23.196208+00:00"
+    },
+    {
+      "file": "2026-02-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/02/01/SOL.csv.gz",
+      "bytes": 2678779,
+      "provider_md5": "f9f85fb3a1f4a3a14c658257a8b55a8c",
+      "md5": "f9f85fb3a1f4a3a14c658257a8b55a8c",
+      "sha256": "a3c2db46d023177d8be2ecac9a9ca2bfba94f0c338b56d6df2ed4e157e077bd6",
+      "verified_utc": "2026-12-31T18:13:23.240737+00:00"
+    },
+    {
+      "file": "2026-03-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/03/01/SOL.csv.gz",
+      "bytes": 2547829,
+      "provider_md5": "1e92d5dce1fad236b21a5aae9645bc80",
+      "md5": "1e92d5dce1fad236b21a5aae9645bc80",
+      "sha256": "1c2827e76540a37de3e398fdef45d3995de7f392ff96abba9c0a21a4d1817e05",
+      "verified_utc": "2026-12-31T18:13:23.133730+00:00"
+    },
+    {
+      "file": "2026-03-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/03/01/SOL.csv.gz",
+      "bytes": 2784111,
+      "provider_md5": "7e21afe8dc2f28269702ccc9442aebcb",
+      "md5": "7e21afe8dc2f28269702ccc9442aebcb",
+      "sha256": "466c162fea9b9defd1459772cd1aaea2449936254e103768285b77cf8c4ca47a",
+      "verified_utc": "2026-12-31T18:13:33.733765+00:00"
+    },
+    {
+      "file": "2026-04-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/04/01/SOL.csv.gz",
+      "bytes": 2436400,
+      "provider_md5": "618707aba70e11148c5243136105769f",
+      "md5": "618707aba70e11148c5243136105769f",
+      "sha256": "eb5ad8fe3b27177736c88728d40523da001e7ff60deea70bffb729ac87848ace",
+      "verified_utc": "2026-12-31T18:13:33.760310+00:00"
+    },
+    {
+      "file": "2026-04-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/04/01/SOL.csv.gz",
+      "bytes": 2561040,
+      "provider_md5": "1ea14ecd4a8c0651d2eaca16762f7ffa",
+      "md5": "1ea14ecd4a8c0651d2eaca16762f7ffa",
+      "sha256": "e0cd0f418afb023072a843c4b820f13a1c3a1c0a695c18fe84857cbe1151c090",
+      "verified_utc": "2026-12-31T18:13:33.782812+00:00"
+    },
+    {
+      "file": "2026-05-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/05/01/SOL.csv.gz",
+      "bytes": 1944654,
+      "provider_md5": "3bc8080ba3debd5ef77437271cc5a3b9",
+      "md5": "3bc8080ba3debd5ef77437271cc5a3b9",
+      "sha256": "dbf8694600c8c56c0eaa20ad867d3d9254b0c0ea0e3a536dbeed2ec47ae84efc",
+      "verified_utc": "2026-12-31T18:13:43.453170+00:00"
+    },
+    {
+      "file": "2026-05-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/05/01/SOL.csv.gz",
+      "bytes": 969218,
+      "provider_md5": "617a7ee50a1c835edf6ebbb26332b41d",
+      "md5": "617a7ee50a1c835edf6ebbb26332b41d",
+      "sha256": "d579374902f3e1c015b5812768f536b213d5c0710d178ea6ddbcd7aec942c95a",
+      "verified_utc": "2026-12-31T18:13:43.292857+00:00"
+    },
+    {
+      "file": "2026-06-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/06/01/SOL.csv.gz",
+      "bytes": 2330720,
+      "provider_md5": "5733a15dc134012c43504431da2e3ca3",
+      "md5": "5733a15dc134012c43504431da2e3ca3",
+      "sha256": "a66eef5140570204c4936bf5edd101080beaec1308a71b9dda064598241e6c82",
+      "verified_utc": "2026-12-31T18:13:43.408159+00:00"
+    },
+    {
+      "file": "2026-06-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/06/01/SOL.csv.gz",
+      "bytes": 1877116,
+      "provider_md5": "f7ff5106f052eb159397b53d4947fb27",
+      "md5": "f7ff5106f052eb159397b53d4947fb27",
+      "sha256": "f52cfec38c77bde55a4a949722050c583d975566c1f2a82d9814eedcdece26e5",
+      "verified_utc": "2026-12-31T18:13:53.113951+00:00"
+    },
+    {
+      "file": "2026-07-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/07/01/SOL.csv.gz",
+      "bytes": 2742387,
+      "provider_md5": "ac8cafae28933264ad0e4ae84ce9a12b",
+      "md5": "ac8cafae28933264ad0e4ae84ce9a12b",
+      "sha256": "529f73288e2ec0aaa7cb4de6723b7ec1e3b7dae355c90f55158035fb968b3bec",
+      "verified_utc": "2026-12-31T18:13:53.207735+00:00"
+    },
+    {
+      "file": "2026-07-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/07/01/SOL.csv.gz",
+      "bytes": 3375303,
+      "provider_md5": "5f56bdcf5e291640c6d5befc19f85090",
+      "md5": "5f56bdcf5e291640c6d5befc19f85090",
+      "sha256": "14a81659904876c448c09bd3afe64b97d54aa457d7d898246e836e7f78749f37",
+      "verified_utc": "2026-12-31T18:13:53.191742+00:00"
+    },
+    {
+      "file": "2026-08-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/08/01/SOL.csv.gz",
+      "bytes": 1494477,
+      "provider_md5": "5ab4abb4fb30be9a723d3ef67a32e804",
+      "md5": "5ab4abb4fb30be9a723d3ef67a32e804",
+      "sha256": "093cfeb06c285faba5e7be96b0e208a7ebaf705efa5f625c7faf99b98b5409df",
+      "verified_utc": "2026-12-31T18:14:02.890403+00:00"
+    },
+    {
+      "file": "2026-08-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/08/01/SOL.csv.gz",
+      "bytes": 753905,
+      "provider_md5": "09580d5535ab85f25f188aa89aa98d25",
+      "md5": "09580d5535ab85f25f188aa89aa98d25",
+      "sha256": "e80e28a5c386d1fe5c719cabcb5c1dab84b25fdf7667edb8940d524a8d24ac6a",
+      "verified_utc": "2026-12-31T18:14:02.710054+00:00"
+    },
+    {
+      "file": "2026-09-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/09/01/SOL.csv.gz",
+      "bytes": 2382315,
+      "provider_md5": "bb9edd1a7fceb99dff5067bba1693942",
+      "md5": "bb9edd1a7fceb99dff5067bba1693942",
+      "sha256": "8f7448ccfb982837425f2ce5353e24bb4cef1d14990eb90c0667e0b8f031471d",
+      "verified_utc": "2026-12-31T18:14:02.925369+00:00"
+    },
+    {
+      "file": "2026-09-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/09/01/SOL.csv.gz",
+      "bytes": 2015531,
+      "provider_md5": "d257779565a13fac6c464b51b918a339",
+      "md5": "d257779565a13fac6c464b51b918a339",
+      "sha256": "7b13195678c42ee7b3bba5b1343959cd062b32bfbd708bbc9d74bae49060b0aa",
+      "verified_utc": "2026-12-31T18:14:12.214990+00:00"
+    },
+    {
+      "file": "2026-10-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/10/01/SOL.csv.gz",
+      "bytes": 2393979,
+      "provider_md5": "9f102a1dd62648a3b3cff51c0c6754a2",
+      "md5": "9f102a1dd62648a3b3cff51c0c6754a2",
+      "sha256": "144e82676fdbfa55f33ad76a380f5d262dcd640480be13cd83dd1c2299613470",
+      "verified_utc": "2026-12-31T18:14:12.155736+00:00"
+    },
+    {
+      "file": "2026-10-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/10/01/SOL.csv.gz",
+      "bytes": 1364062,
+      "provider_md5": "e6af998d9e563971b1a6a571ef22a9e4",
+      "md5": "e6af998d9e563971b1a6a571ef22a9e4",
+      "sha256": "4e33beb05706eec4b93b082b60bb0f1d94a95cef5e7f27dffed13432dfa39675",
+      "verified_utc": "2026-12-31T18:14:12.094593+00:00"
+    },
+    {
+      "file": "2026-11-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/11/01/SOL.csv.gz",
+      "bytes": 1651769,
+      "provider_md5": "165060aea9d303b69908b23ef25c9b57",
+      "md5": "165060aea9d303b69908b23ef25c9b57",
+      "sha256": "3757958124bcfc4d62a63ccb91515032d17c7bb0d4ea7e9fdf4b6f6038ce7d1f",
+      "verified_utc": "2026-12-31T18:14:22.727742+00:00"
+    },
+    {
+      "file": "2026-11-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/11/01/SOL.csv.gz",
+      "bytes": 1045832,
+      "provider_md5": "3089e3b2919e72e216f6533951cd21ac",
+      "md5": "3089e3b2919e72e216f6533951cd21ac",
+      "sha256": "734127a284909187205216d04f99cc484b11b747eb4df9e586be29a74838754a",
+      "verified_utc": "2026-12-31T18:14:22.663626+00:00"
+    },
+    {
+      "file": "2026-12-01_quotes.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/quotes/2026/12/01/SOL.csv.gz",
+      "bytes": 2382424,
+      "provider_md5": "b43689a830ed62c7c05ccb87f51ecf26",
+      "md5": "b43689a830ed62c7c05ccb87f51ecf26",
+      "sha256": "16dc7fb4a27ce71614b472884a79ee2269c20567c2b10501871d8fa558723821",
+      "verified_utc": "2026-12-31T18:14:22.775239+00:00"
+    },
+    {
+      "file": "2026-12-01_trades.csv.gz",
+      "url": "https://datasets.tardis.dev/v1/hyperliquid/trades/2026/12/01/SOL.csv.gz",
+      "bytes": 1327268,
+      "provider_md5": "7b82d9eb014decc3c04a42d556c70c48",
+      "md5": "7b82d9eb014decc3c04a42d556c70c48",
+      "sha256": "d8456fb87e442979a621af4d87ec1b675c2d4d9ddfa2c0fff9c78dff653f472a",
+      "verified_utc": "2026-12-31T18:14:33.028049+00:00"
+    }
+  ]
+}

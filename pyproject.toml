@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "predictive-market-making"
+version = "0.4.1"
+description = "Cross-instrument market microstructure and observed order lifecycle research"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+authors = [{name = "Zilan Younes"}]
+dependencies = [
+  "numpy==2.3.5",
+  "scipy==1.17.0",
+  "pyarrow==25.0.1",
+  "scikit-learn==1.8.0",
+  "matplotlib==3.10.8",
+  "reportlab==4.4.10",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

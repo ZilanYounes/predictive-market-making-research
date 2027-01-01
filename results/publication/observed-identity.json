@@ -1,0 +1,133 @@
+{
+  "AAPL": {
+    "orders": 20358,
+    "source_events": 400391,
+    "submitted_shares": 1535825,
+    "linked_fill_shares": 273902,
+    "observed_fill_fraction": 0.17834193348851596,
+    "observed_any_fill": 0.1571372433441399,
+    "excluded": {
+      "partial_cancellation": 50,
+      "visibility": 108
+    },
+    "proxies": {
+      "touch": {
+        "fill_shares": 316467,
+        "fill_fraction": 0.20605667963472402,
+        "any_fill": 0.18287651046271736,
+        "false_positives": 524,
+        "false_negatives": 0,
+        "false_positive_rate": 0.03053791013462323,
+        "false_negative_rate": 0.0,
+        "mean_abs_fraction_error": 0.02397797896779338
+      },
+      "strict": {
+        "fill_shares": 0,
+        "fill_fraction": 0.0,
+        "any_fill": 0.0,
+        "false_positives": 0,
+        "false_negatives": 3199,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 1.0,
+        "mean_abs_fraction_error": 0.15277538921432238
+      },
+      "displayed_queue": {
+        "fill_shares": 224322,
+        "fill_fraction": 0.14605960965604806,
+        "any_fill": 0.12167206994793202,
+        "false_positives": 1,
+        "false_negatives": 723,
+        "false_positive_rate": 5.8278454455387845e-05,
+        "false_negative_rate": 0.22600812753985622,
+        "mean_abs_fraction_error": 0.03827733898791198
+      }
+    }
+  },
+  "MSFT": {
+    "orders": 201549,
+    "source_events": 668765,
+    "submitted_shares": 119370440,
+    "linked_fill_shares": 3339527,
+    "observed_fill_fraction": 0.02797616394812652,
+    "observed_any_fill": 0.041726825734684864,
+    "excluded": {
+      "partial_cancellation": 1885
+    },
+    "proxies": {
+      "touch": {
+        "fill_shares": 7329132,
+        "fill_fraction": 0.06139821550460901,
+        "any_fill": 0.11838312271457561,
+        "false_positives": 15450,
+        "false_negatives": 0,
+        "false_positive_rate": 0.07999420106762486,
+        "false_negative_rate": 0.0,
+        "mean_abs_fraction_error": 0.052102218900451164
+      },
+      "strict": {
+        "fill_shares": 0,
+        "fill_fraction": 0.0,
+        "any_fill": 0.0,
+        "false_positives": 0,
+        "false_negatives": 8410,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 1.0,
+        "mean_abs_fraction_error": 0.040104113448015594
+      },
+      "displayed_queue": {
+        "fill_shares": 1179889,
+        "fill_fraction": 0.009884264479547869,
+        "any_fill": 0.010692188996224244,
+        "false_positives": 12,
+        "false_negatives": 6267,
+        "false_positive_rate": 6.213141830495135e-05,
+        "false_negative_rate": 0.7451843043995243,
+        "mean_abs_fraction_error": 0.030943413662798458
+      }
+    }
+  },
+  "AMZN": {
+    "orders": 14189,
+    "source_events": 269748,
+    "submitted_shares": 1048124,
+    "linked_fill_shares": 95908,
+    "observed_fill_fraction": 0.09150444031431396,
+    "observed_any_fill": 0.09613080555359786,
+    "excluded": {
+      "partial_cancellation": 5,
+      "visibility": 37
+    },
+    "proxies": {
+      "touch": {
+        "fill_shares": 114795,
+        "fill_fraction": 0.10952425476374933,
+        "any_fill": 0.11473676791881035,
+        "false_positives": 264,
+        "false_negatives": 0,
+        "false_positive_rate": 0.020584795321637428,
+        "false_negative_rate": 0.0,
+        "mean_abs_fraction_error": 0.017064490857402963
+      },
+      "strict": {
+        "fill_shares": 0,
+        "fill_fraction": 0.0,
+        "any_fill": 0.0,
+        "false_positives": 0,
+        "false_negatives": 1364,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 1.0,
+        "mean_abs_fraction_error": 0.09196787675234007
+      },
+      "displayed_queue": {
+        "fill_shares": 76461,
+        "fill_fraction": 0.0729503379371143,
+        "any_fill": 0.07357812389879484,
+        "false_positives": 0,
+        "false_negatives": 320,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.23460410557184752,
+        "mean_abs_fraction_error": 0.02340869554049717
+      }
+    }
+  }
+}
